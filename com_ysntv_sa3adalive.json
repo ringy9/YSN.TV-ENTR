@@ -9,7 +9,7 @@
   "announcement": {
     "enabled": false,
     "id": "welcome-2026-11-30",
-    "type": "card", //ticker
+    "type": "card", 
     "style": "live",
     "icon": "📢",
     "badge": "",

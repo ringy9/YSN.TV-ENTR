@@ -17,7 +17,7 @@
     "message": "كل المباريات مباشرة في مكان واحد",
     "button_text": "",
     "url": "",
-    "dismissible": true,
+    "dismissible": false,
     "start_at": "",
     "end_at": "",
     "background_color": "",

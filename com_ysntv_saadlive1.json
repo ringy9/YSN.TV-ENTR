@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -283,16 +283,16 @@
   },
   "ads_config": {
     "enabled": true,
-    "default_network": "levelplay",
-    "fallback_network": "admob",
+    "default_network": "admob",
+    "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-8787914644651926~3583501144",
-      "banner_id": "ca-app-pub-8787914644651926/8003533549",
-      "interstitial_id": "ca-app-pub-8787914644651926/3969075291",
-      "native_id": "ca-app-pub-8787914644651926/5609460027",
-      "app_open_id": "ca-app-pub-8787914644651926/6227151514",
-      "rewarded_id": "ca-app-pub-8787914644651926/1067579787"
+      "app_id": "ca-app-pub-9786019404931030~7036477677",
+      "banner_id": "ca-app-pub-9786019404931030/8648942248",
+      "interstitial_id": "ca-app-pub-9786019404931030/7335860570",
+      "native_id": "ca-app-pub-9786019404931030/1069835127",
+      "app_open_id": "ca-app-pub-9786019404931030/4107062000",
+      "rewarded_id": "ca-app-pub-9786019404931030/2014864093"
     },
     "max": {
       "enabled": false,
@@ -410,8 +410,8 @@
       },
       "interstitial": {
         "enabled": true,
-        "network": "levelplay",
-        "fallback_network": "admob",
+        "network": "admob",
+        "fallback_network": "levelplay",
         "first_click": true,
         "first_click_only": false,
         "show_every_clicks": 5,

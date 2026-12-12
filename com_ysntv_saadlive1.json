@@ -17,7 +17,7 @@
     "message": "لمشاهدة المباراة حمل تطبيق ",
     "button_text": "YAMINE TV",
     "url": "https://play.google.com/store/apps/details?id=com.haydat.sa3adalive",
-    "dismissible": true,
+    "dismissible": false,
     "start_at": "",
     "end_at": "",
     "background_color": "",

@@ -214,35 +214,55 @@
         }
       ]
     },
-        {
-  "fixture_id": 1557514,
-  "match_label": "ليفربول ضد ليدز يونايتد",
-  "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-  "servers": [
-    { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 3", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" }
-  ]
-},
+ {
+    "fixture_id": 1570489,
+    "match_label": "مالقا ضد برشلونة",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein4/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein4.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1557515,
+    "match_label": "مانشستر سيتي ضد تشيلسي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a14.kora-plus.li/live/b1.m3u8?token=dpxlYv7dahrPKUXooezcjetrHSE&exp=1797095440", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1552852,
+    "match_label": "باريس سان جيرمان ضد باريس إف سي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein3.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://a14.kora-plus.li/live/b3.m3u8?token=4PZ-_p2wjWFv5B5DtgWVhDXsXEM&exp=1797095625", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "https://a14.kora-plus.li/live/b1.m3u8?token=0WEOgxbgDSgf7CbuwvwIUfgHSjk&exp=1796849388", "type": "m3u8" }
+    ]
+  },
     {
-      "fixture_id": 1557473,
-      "match_label": "ليفربول ضد مانشستر يونايتد",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/thumbnailURL.png?raw=true",
+  "fixture_id": 1603104,
+  "match_label": "النصر السعودي ضد الشباب",
+      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
+          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
           "type": "m3u8"
         },
         {
           "name": "السيرفر 2",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
-          "type": "mp4"
+          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
+          "type": "m3u8"
         },
         {
           "name": "السيرفر 3",
-          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4",
-          "type": "mp4"
+          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
+          "type": "m3u8"
         }
       ]
     }

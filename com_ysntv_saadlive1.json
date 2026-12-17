@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": false,
+    "enabled": true,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -74,7 +74,7 @@
       1168
     ],
     "featured_fixture_ids": [
-      1657014,
+      1654376,
       1654365,
       1647903
     ],

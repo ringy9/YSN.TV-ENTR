@@ -244,7 +244,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://iraqmaaxpro.cc.cd/iraq/bein2/1080.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://iraqmaaxpro.cc.cd/iraq/bein1/1080.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "https://iraqmaaxpro.cc.cd/iraq/bein1/480.m3u8", "type": "m3u8" }
     ]
   },
@@ -255,7 +255,7 @@
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
       { "name": "السيرفر 1", "url": "https://iraqmaaxpro.cc.cd/iraq/bein2/1080.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://iraqmaaxpro.cc.cd/iraq/bein1/480.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://iraqmaaxpro.cc.cd/iraq/bein2/480.m3u8", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]
   },

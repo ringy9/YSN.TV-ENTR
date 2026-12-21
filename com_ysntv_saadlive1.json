@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": false,
+    "enabled": true,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -16,7 +16,7 @@
     "title": "🔥 حمل تطبيق Yamine tv",
     "message": "لمشاهدة المباريات حمل تطبيق",
     "button_text": "YAMINE TV",
-    "url": "https://play.google.com/store/apps/details?id=com.viviana.ilyastv",
+    "url": "https://play.google.com/store/apps/details?id=com.yaminetv.kooralive",
     "dismissible": false,
     "start_at": "",
     "end_at": "",

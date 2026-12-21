@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -217,7 +217,7 @@
       ]
     },
   {
-    "fixture_id": 1570497,
+    "fixture_id": 1557480,
     "match_label": "ديبورتيفو لاكورونيا ضد ريال مدريد",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [

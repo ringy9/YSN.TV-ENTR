@@ -216,16 +216,7 @@
         }
       ]
     },
-  {
-    "fixture_id": 1557480,
-    "match_label": "ديبورتيفو لاكورونيا ضد ريال مدريد",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://a16.kora-plus.li/live/b1.m3u8?token=127mA5U2-DgSz5pl2xlTItB7D3Q&exp=1797797378", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-    ]
-  },
+
     {
   "fixture_id": 1603104,
   "match_label": "النصر السعودي ضد الشباب",

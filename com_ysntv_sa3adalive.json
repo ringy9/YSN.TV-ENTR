@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": false,
+    "enabled": true,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -216,7 +216,16 @@
         }
       ]
     },
-
+  {
+  "fixture_id": 1660710,
+  "match_label": "النصر ضد الأهلي السعودي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
     {
   "fixture_id": 1603104,
   "match_label": "النصر السعودي ضد الشباب",

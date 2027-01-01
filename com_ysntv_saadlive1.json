@@ -77,7 +77,7 @@
       826
     ],
     "featured_fixture_ids": [
-  1557537,
+  1603122,
   1557541,
   1557544,
   1557543
@@ -216,49 +216,16 @@
       ]
     },
 
-  {
-    "fixture_id": 1557537,
-    "match_label": "أستون فيلا ضد ليفربول",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein2/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-    ]
-  },
-
-  {
-    "fixture_id": 1557541,
-    "match_label": "فولهام ضد أرسنال",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-    ]
-  },
-
-  {
-    "fixture_id": 1557544,
-    "match_label": "مانشستر يونايتد ضد سندرلاند",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://a14.kora-plus.li/live/b4.m3u8?token=mrauGiox3GlXH3m37o0UUE0wlYg&exp=1798660881", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-    ]
-  },
-
-  {
-    "fixture_id": 1557543,
-    "match_label": "إيبسويتش تاون ضد تشيلسي",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-    ]
-  },
+{
+  "fixture_id": 1603122,
+  "match_label": "النصر السعودي ضد الهلال السعودي",
+  "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+  "servers": [
+    { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+    { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+    { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+  ]
+},
 
     
     {

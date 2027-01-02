@@ -226,7 +226,7 @@
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]
   },
-  {
+  { 
     "fixture_id": 1557547,
     "match_label": "أرسنال ضد إيبسويتش تاون",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",

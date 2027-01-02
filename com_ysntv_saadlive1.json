@@ -77,10 +77,10 @@
       826
     ],
     "featured_fixture_ids": [
-  1603122,
-  1557541,
-  1557544,
-  1557543
+  1570505,
+  1557547,
+  1557553,
+  1557550
     ],
     "strong_team_ids": [
       529,
@@ -221,7 +221,7 @@
     "match_label": "برايتون ضد مانشستر يونايتد",
     "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
     "servers": [
-      { "name": "السيرفر 1", "url": "https://a14.kora-plus.li/live/b1.m3u8?token=ZUJkz_IeprkTS3cU1dD9iO0Il60&exp=1798896551", "type": "m3u8" },
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
       { "name": "السيرفر 2", "url": "https://a14.kora-plus.li/live/b1.m3u8?token=ZUJkz_IeprkTS3cU1dD9iO0Il60&exp=1798896551", "type": "m3u8" },
       { "name": "السيرفر 3", "url": "", "type": "m3u8" }
     ]

@@ -216,16 +216,46 @@
       ]
     },
 
-{
-  "fixture_id": 1603122,
-  "match_label": "النصر السعودي ضد الهلال السعودي",
-  "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-  "servers": [
-    { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 2", "url": "https://a11.kora-plus.li/live/thman1.m3u8?token=pLhk3IOJxLYTdsd0ZmUE03GeZFk&exp=1798824454", "type": "m3u8" },
-    { "name": "السيرفر 3", "url": "", "type": "m3u8" }
-  ]
-},
+  {
+    "fixture_id": 1557550,
+    "match_label": "برايتون ضد مانشستر يونايتد",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1557547,
+    "match_label": "أرسنال ضد إيبسويتش تاون",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1557553,
+    "match_label": "ليفربول ضد كوفنتري سيتي",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
+  {
+    "fixture_id": 1570505,
+    "match_label": "إسبانيول ضد برشلونة",
+    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
+    "servers": [
+      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
+      { "name": "السيرفر 3", "url": "", "type": "m3u8" }
+    ]
+  },
 
     
     {
